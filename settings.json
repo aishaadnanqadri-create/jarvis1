@@ -1,0 +1,10 @@
+{
+    "voice_mode": true,
+    "wake_word_enabled": true,
+    "dark_mode": true,
+    "chat_memory_enabled": true,
+    "location": {
+        "latitude": 40.7128,
+        "longitude": -74.006
+    }
+}
